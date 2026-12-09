@@ -495,9 +495,15 @@ mcp:
       url: http://localhost:9090/mcp
       apiKey: secret-token
       enabled: true
+    - name: floo
+      url: https://api.getfloo.com/mcp
+      apiKey: your-floo-api-key
+      enabled: true
 ```
 
 Any MCP server speaking the JSON-RPC `tools/list` + `tools/call` protocol over HTTP is supported.
+
+For example, [Floo](https://getfloo.com/docs/guides/mcp) lets tota build and run production web apps: hosting, Postgres, auth, scheduled jobs, and storage, managed through MCP. Set `apiKey` to your Floo API key (`FLOO_KEY`); tota sends it as an `Authorization: Bearer` header.
 
 ---
 
